@@ -55,7 +55,7 @@ This is not a wrapper around an existing firewall distribution. It is a ground-u
 
 | System Dashboard | Service Managament |
 | :---: | :---: |
-| ![Dashboard Layout](./Screenshots/01-db.png) <br> *Real-time traffic accounting and interface states* | ![Service Management](./Screenshots/10-services.png) <br> *Service Management* |
+| ![Dashboard Layout](./Screenshots/01-db.png) <br> *Real-time Stats and Firewall Audit* | ![Service Management](./Screenshots/10-services.png) <br> *Service Management* |
 
 | Packet Filter Rules Engine | File Integrity Monitoring |
 | :---: | :---: |
