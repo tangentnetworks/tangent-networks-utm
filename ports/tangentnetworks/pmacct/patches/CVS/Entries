@@ -1,0 +1,11 @@
+/patch-configure_ac/1.8/Mon Sep 28 15:25:43 2026//TOPENBSD_8_0
+/patch-examples_lg_Makefile_am/1.2/Fri Mar 11 19:46:56 2022//TOPENBSD_8_0
+/patch-src_Makefile_am/1.3/Mon Sep 28 15:25:43 2026//TOPENBSD_8_0
+/patch-src_bgp_bgp_c/1.3/Thu May 21 15:59:47 2026//TOPENBSD_8_0
+/patch-src_isis_isis_c/1.8/Mon Sep 28 15:25:43 2026//TOPENBSD_8_0
+/patch-src_nl_c/1.1/Thu May 21 15:59:47 2026//TOPENBSD_8_0
+/patch-src_pmacct_c/1.1/Thu May 21 15:59:47 2026//TOPENBSD_8_0
+/patch-src_pmacctd_c/1.3/Thu May 21 15:59:47 2026//TOPENBSD_8_0
+/patch-src_sql_common_m_c/1.1/Thu May 21 15:59:47 2026//TOPENBSD_8_0
+/patch-src_util_c/1.1/Thu May 21 15:59:47 2026//TOPENBSD_8_0
+D

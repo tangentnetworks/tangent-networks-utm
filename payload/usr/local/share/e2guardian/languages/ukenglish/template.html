@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Access Denied</title>
+<style>
+  :root { --bg:#f4f5f7; --card:#fff; --text:#1f2937; --muted:#6b7280; --accent:#dc2626; --line:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#111827; --card:#1f2937; --text:#f3f4f6; --muted:#9ca3af; --accent:#f87171; --line:#374151; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+         background:var(--bg); color:var(--text);
+         font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; padding:1rem; }
+  .card { background:var(--card); max-width:560px; width:100%; border-radius:12px;
+          border-top:6px solid var(--accent); box-shadow:0 4px 24px rgba(0,0,0,.12); padding:2rem; }
+  h1 { margin:0 0 .25rem; font-size:1.6rem; }
+  .sub { margin:0 0 1.5rem; color:var(--muted); }
+  dl { margin:0; border-top:1px solid var(--line); }
+  .row { display:flex; gap:1rem; padding:.7rem 0; border-bottom:1px solid var(--line); }
+  dt { flex:0 0 7rem; color:var(--muted); font-size:.9rem; }
+  dd { margin:0; word-break:break-all; }
+  footer { margin-top:1.25rem; font-size:.85rem; color:var(--muted); }
+</style>
+</head>
+<body>
+  <main class="card">
+    <h1>Access denied</h1>
+    <p class="sub">This page has been blocked by the web filter.</p>
+    <dl>
+      <div class="row"><dt>Address</dt><dd>-URL-</dd></div>
+      <div class="row"><dt>Reason</dt><dd>-REASONGIVEN-</dd></div>
+      <div class="row"><dt>Category</dt><dd>-CATEGORIES-</dd></div>
+      <div class="row"><dt>User</dt><dd>-USER-</dd></div>
+      <div class="row"><dt>Your IP</dt><dd>-IP-</dd></div>
+    </dl>
+    <footer>If you think this is a mistake, contact your network administrator.</footer>
+  </main>
+</body>
+</html>
