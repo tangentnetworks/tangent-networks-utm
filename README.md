@@ -10,7 +10,7 @@ SPDX-License-Identifier: BSD-3-Clause
 >
 > This software is provided "as is", without warranty of any kind, express or implied. The authors and contributors accept no responsibility or liability for any damage, data loss, system instability, or other adverse outcomes arising from its use. It is not intended for general use outside this project or closely related derivative systems. Use at your own risk.
 
-A Unified Threat Management platform built on OpenBSD 7.9. Self-hosted, open source (BSD 3-Clause), zero cloud dependency.
+A Unified Threat Management platform built on OpenBSD 8.0 release. Self-hosted, open source (BSD 3-Clause), zero cloud dependency.
 
 This is not a wrapper around an existing firewall distribution. It is a ground-up implementation of a privilege-separated UTM stack with a browser-based management interface, written on top of a stock OpenBSD install. Every component -- the boot orchestration, the WebUI, the inspection chain, the privilege separation model, the log rotation framework -- is purpose-built for this platform.
 
@@ -133,7 +133,7 @@ SSLproxy acts as the IPv6/IPv4 protocol boundary. IPv6 LAN flows are diverted to
 
 ## Requirements
 
-**Operating system:** OpenBSD 7.8 or 7.9 (amd64, arm64). No other OS or architecture is supported.
+**Operating system:** OpenBSD 8.0 (amd64, arm64). No other OS or architecture is supported.
 
 **Hardware minimum:**
 - 2-core x86-64 CPU
@@ -161,7 +161,7 @@ SSLproxy acts as the IPv6/IPv4 protocol boundary. IPv6 LAN flows are diverted to
 
 ## Installation
 
-Copy the installer directory to the target machine and run the master orchestrator as root on a fresh OpenBSD 7.8 or 7.9 install.
+Copy the installer directory to the target machine and run the master orchestrator as root on a fresh OpenBSD 8.0 install.
 
 > **For further instructions, see [INSTALL.md](INSTALL.md).**
 
